@@ -1,76 +1,61 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="الموقع الشخصي — نبذة عني ومهاراتي ومشاريعي وطرق التواصل.">
-  <meta name="theme-color" content="#0b1220">
-  <title>موقعي الشخصي</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="TATA — الموقع الشخصي. تعرف على قصتي ومشاريعي وصوري.">
+<title>TATA | الموقع الشخصي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home">موقعي<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
-    <nav id="nav">
-      <a href="#about">من أنا</a>
-      <a href="#skills">المهارات</a>
-      <a href="#projects">المشاريع</a>
-      <a href="#contact">تواصل معي</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="تغيير المظهر">◐</button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">أهلًا بك في موقعي الشخصي</p>
-        <h1>مرحبًا، أنا <span>[اكتب اسمك هنا]</span></h1>
-        <h2>أتعلم وأصنع أشياء رقمية مميزة</h2>
-        <p class="intro">هنا يمكنك التعرف عليّ، واستكشاف مهاراتي ومشاريعي، والتواصل معي.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">شاهد مشاريعي</a>
-          <a class="btn secondary" href="#contact">تواصل معي</a>
-        </div>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="orb">✦</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div>
-    </section>
-
-    <section class="section" id="about">
-      <p class="eyebrow">نبذة مختصرة</p>
-      <h2>من أنا؟</h2>
-      <p class="section-text">اكتب هنا نبذة قصيرة عن نفسك واهتماماتك وما تحب تعلمه أو إنجازه. يمكنك تعديل هذا النص بسهولة من ملف index.html.</p>
-    </section>
-
-    <section class="section" id="skills">
-      <p class="eyebrow">ما أتعلمه</p>
-      <h2>مهاراتي</h2>
-      <div class="cards">
-        <article class="card"><div class="card-icon">⌘</div><h3>تصميم الويب</h3><p>بناء صفحات مرتبة وسهلة الاستخدام.</p></article>
-        <article class="card"><div class="card-icon">〈〉</div><h3>HTML وCSS</h3><p>إنشاء هيكل الموقع وتنسيق مظهره.</p></article>
-        <article class="card"><div class="card-icon">JS</div><h3>JavaScript</h3><p>إضافة التفاعل والوظائف للموقع.</p></article>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <p class="eyebrow">أعمالي</p>
-      <h2>مشاريعي</h2>
-      <div class="cards">
-        <article class="card project"><span class="project-tag">مشروع 01</span><h3>مشروعي الأول</h3><p>اكتب وصفًا مختصرًا لمشروعك الأول هنا.</p><a href="#contact">استفسر عن المشروع ←</a></article>
-        <article class="card project"><span class="project-tag">مشروع 02</span><h3>مشروعي الثاني</h3><p>أضف تفاصيل مشروع آخر أو احذف البطاقة إن لم تكن تحتاجها.</p><a href="#contact">استفسر عن المشروع ←</a></article>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <p class="eyebrow">يسعدني تواصلك</p>
-      <h2>لنتواصل معًا</h2>
-      <p class="section-text">أضف وسيلة التواصل التي تفضلها، ولا تضع معلومات شخصية لا تريد نشرها للعامة.</p>
-      <a class="btn primary" href="mailto:your-email@example.com">راسلني عبر البريد</a>
-      <p class="small-note">استبدل your-email@example.com ببريد مخصص للتواصل.</p>
-    </section>
-  </main>
-
-  <footer><p>© <span id="year"></span> [اسمك]. جميع الحقوق محفوظة.</p><a href="#home">العودة للأعلى ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar glass">
+  <a class="logo" href="#home"><span class="logo-mark">T</span><span>TATA<span class="dot">.</span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="nav">
+    <a href="#about" data-ar="من أنا" data-en="About">من أنا</a>
+    <a href="#journey" data-ar="رحلتي" data-en="Journey">رحلتي</a>
+    <a href="#gallery" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
+    <a href="#projects" data-ar="مشاريعي" data-en="Projects">مشاريعي</a>
+    <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+  </nav>
+  <div class="tools"><button class="tool-btn" id="langToggle" aria-label="Change language">EN</button><button class="tool-btn" id="themeToggle" aria-label="Toggle theme">☼</button></div>
+</header>
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow"><i></i><span data-ar="الموقع الشخصي" data-en="PERSONAL WEBSITE">الموقع الشخصي</span></span>
+    <h1><span data-ar="أهلًا، أنا" data-en="Hello, I'm">أهلًا، أنا</span><br><em data-ar="صاحب الحكاية." data-en="the person behind the story.">صاحب الحكاية.</em></h1>
+    <p class="lead" data-ar="مساحة رقمية تجمع حكايتي، الأشياء التي أتعلمها، والأفكار والمشاريع التي أعمل عليها." data-en="A digital space for my story, the things I'm learning, and the ideas and projects I'm building.">مساحة رقمية تجمع حكايتي، الأشياء التي أتعلمها، والأفكار والمشاريع التي أعمل عليها.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#about" data-ar="اكتشف قصتي" data-en="Discover my story">اكتشف قصتي</a><a class="btn btn-quiet" href="#projects" data-ar="شاهد مشاريعي ↗" data-en="Explore projects ↗">شاهد مشاريعي ↗</a></div>
+    <div class="hero-meta"><span class="pulse"></span><span data-ar="أتعلم · أبني · أتطور" data-en="Learning · Building · Growing">أتعلم · أبني · أتطور</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="visual-glow"></div><div class="visual-card glass"><div class="visual-top"><span>TATA / 01</span><span>✳</span></div><div class="monogram">T<span>.</span></div><div class="visual-bottom"><span data-ar="رحلة مستمرة" data-en="A journey in progress">رحلة مستمرة</span><b>2026 — ∞</b></div></div>
+    <div class="float-chip chip-one glass">✦ <span data-ar="أفكار جديدة" data-en="Fresh ideas">أفكار جديدة</span></div><div class="float-chip chip-two glass">⌘ <span>Creative mind</span></div>
+  </div>
+</section>
+<section class="section-wrap section-block" id="about">
+  <div class="section-heading"><span class="eyebrow">01 / <span data-ar="نبذة" data-en="ABOUT">نبذة</span></span><h2 data-ar="كل حكاية تبدأ <em>بفضول.</em>" data-en="Every story starts with <em>curiosity.</em>">كل حكاية تبدأ <em>بفضول.</em></h2></div>
+  <div class="about-grid"><div class="about-lead glass"><span class="quote-mark">“</span><p data-ar="أنا شخص يحب اكتشاف الأفكار وتحويلها إلى تجارب حقيقية. أؤمن أن التعلم المستمر والتجربة هما الطريق لصناعة شيء له قيمة." data-en="I'm someone who enjoys exploring ideas and turning them into real experiences. I believe continuous learning and experimentation are how meaningful things are made.">أنا شخص يحب اكتشاف الأفكار وتحويلها إلى تجارب حقيقية. أؤمن أن التعلم المستمر والتجربة هما الطريق لصناعة شيء له قيمة.</p></div><div class="about-details"><p data-ar="هذا المكان مساحتي لأشارك ما أتعلمه، وما أصنعه، واللحظات التي أريد الاحتفاظ بها. سأضيف تفاصيل قصتي وصوري الخاصة بنفسي مع الوقت." data-en="This is my space to share what I learn, what I create, and moments worth keeping. I'll add more of my story and personal photos over time.">هذا المكان مساحتي لأشارك ما أتعلمه، وما أصنعه، واللحظات التي أريد الاحتفاظ بها. سأضيف تفاصيل قصتي وصوري الخاصة بنفسي مع الوقت.</p><div class="mini-stats"><div><strong>01</strong><span data-ar="فضول دائم" data-en="Always curious">فضول دائم</span></div><div><strong>∞</strong><span data-ar="أفكار قادمة" data-en="Ideas ahead">أفكار قادمة</span></div><div><strong>24/7</strong><span data-ar="شغف بالتعلم" data-en="Love to learn">شغف بالتعلم</span></div></div></div></div>
+</section>
+<section class="section-wrap section-block" id="journey">
+  <div class="section-heading"><span class="eyebrow">02 / <span data-ar="الرحلة" data-en="THE JOURNEY">الرحلة</span></span><h2 data-ar="خطوات صغيرة، <em>طموح كبير.</em>" data-en="Small steps, <em>big ambition.</em>">خطوات صغيرة، <em>طموح كبير.</em></h2></div>
+  <div class="journey glass"><div class="journey-item"><span class="journey-dot"></span><small>01</small><div><h3 data-ar="البداية" data-en="The beginning">البداية</h3><p data-ar="بداية رحلة الاستكشاف والتعلم وتجربة أشياء جديدة." data-en="The start of exploring, learning, and trying new things.">بداية رحلة الاستكشاف والتعلم وتجربة أشياء جديدة.</p></div><span class="journey-label" data-ar="فضول" data-en="Curiosity">فضول</span></div><div class="journey-item"><span class="journey-dot"></span><small>02</small><div><h3 data-ar="التجربة والبناء" data-en="Experiment & build">التجربة والبناء</h3><p data-ar="تحويل الأفكار إلى مشاريع وتجارب عملية." data-en="Turning ideas into practical projects and experiments.">تحويل الأفكار إلى مشاريع وتجارب عملية.</p></div><span class="journey-label" data-ar="تطور" data-en="Growth">تطور</span></div><div class="journey-item"><span class="journey-dot"></span><small>03</small><div><h3 data-ar="ما القادم؟" data-en="What's next?">ما القادم؟</h3><p data-ar="المزيد من التعلم، والمشاريع، والإنجازات التي تستحق المشاركة." data-en="More learning, projects, and milestones worth sharing.">المزيد من التعلم، والمشاريع، والإنجازات التي تستحق المشاركة.</p></div><span class="journey-label" data-ar="مستمر" data-en="In progress">مستمر</span></div></div>
+</section>
+<section class="section-wrap section-block" id="gallery">
+  <div class="section-heading heading-row"><div><span class="eyebrow">03 / <span data-ar="لحظات" data-en="MOMENTS">لحظات</span></span><h2 data-ar="معرض <em>الصور.</em>" data-en="The photo <em>gallery.</em>">معرض <em>الصور.</em></h2></div><p data-ar="مساحة للصور والذكريات التي تختار مشاركتها." data-en="A place for photos and memories you choose to share.">مساحة للصور والذكريات التي تختار مشاركتها.</p></div>
+  <div class="gallery-grid"><figure class="gallery-large"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Creative workspace"><figcaption data-ar="مساحة للإبداع" data-en="A space to create">مساحة للإبداع</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Technology and learning"><figcaption data-ar="تعلم واكتشاف" data-en="Learning & discovery">تعلم واكتشاف</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Nature landscape"><figcaption data-ar="لحظات هادئة" data-en="Quiet moments">لحظات هادئة</figcaption></figure></div>
+  <p class="gallery-note" data-ar="الصور الحالية تجريبية للتصميم — سنستبدلها بصورك التي تختار مشاركتها." data-en="These are sample images for the design — we'll replace them with the photos you choose to share.">الصور الحالية تجريبية للتصميم — سنستبدلها بصورك التي تختار مشاركتها.</p>
+</section>
+<section class="section-wrap section-block" id="projects">
+  <div class="section-heading"><span class="eyebrow">04 / <span data-ar="ما أصنعه" data-en="WHAT I BUILD">ما أصنعه</span></span><h2 data-ar="أفكار تتحول <em>إلى واقع.</em>" data-en="Ideas become <em>reality.</em>">أفكار تتحول <em>إلى واقع.</em></h2></div>
+  <div class="project-grid"><article class="project-card glass"><div class="project-number">01</div><div class="project-symbol">◈</div><h3 data-ar="مشاريع الويب" data-en="Web projects">مشاريع الويب</h3><p data-ar="مواقع وتجارب رقمية أعمل على تطويرها والتعلم من خلالها." data-en="Websites and digital experiences I'm building and learning from.">مواقع وتجارب رقمية أعمل على تطويرها والتعلم من خلالها.</p><span class="project-foot">DESIGN / DEVELOPMENT</span></article><article class="project-card glass"><div class="project-number">02</div><div class="project-symbol">⌘</div><h3 data-ar="أفكار ومنتجات" data-en="Ideas & products">أفكار ومنتجات</h3><p data-ar="أفكار تقنية أحولها تدريجيًا إلى نماذج ومشاريع قابلة للتجربة." data-en="Technology ideas gradually shaped into prototypes and experiments.">أفكار تقنية أحولها تدريجيًا إلى نماذج ومشاريع قابلة للتجربة.</p><span class="project-foot">IDEAS / EXPERIMENTS</span></article><article class="project-card glass"><div class="project-number">03</div><div class="project-symbol">✳</div><h3 data-ar="رحلة التعلم" data-en="Learning journey">رحلة التعلم</h3><p data-ar="مهارات جديدة وتجارب مستمرة وخطوات صغيرة نحو أهداف أكبر." data-en="New skills, ongoing experiments, and small steps toward bigger goals.">مهارات جديدة وتجارب مستمرة وخطوات صغيرة نحو أهداف أكبر.</p><span class="project-foot">LEARN / GROW</span></article></div>
+</section>
+<section class="section-wrap contact-section" id="contact"><div class="contact-card glass"><span class="eyebrow">05 / CONTACT</span><h2 data-ar="عندك فكرة؟<br><em>خلينا نتكلم.</em>" data-en="Have an idea?<br><em>Let's connect.</em>">عندك فكرة؟<br><em>خلينا نتكلم.</em></h2><p data-ar="يسعدني التواصل بخصوص المشاريع والأفكار والتعاون." data-en="I'd be glad to connect about projects, ideas, and collaboration.">يسعدني التواصل بخصوص المشاريع والأفكار والتعاون.</p><a class="btn btn-primary" href="mailto:hello@example.com" data-ar="راسلني ↗" data-en="Send an email ↗">راسلني ↗</a><small data-ar="سيتم إضافة بريد التواصل بعد اختياره." data-en="A contact email will be added once selected.">سيتم إضافة بريد التواصل بعد اختياره.</small></div></section>
+</main>
+<footer class="footer section-wrap"><a class="logo" href="#home"><span class="logo-mark">T</span><span>TATA<span class="dot">.</span></span></a><p data-ar="صُنع بشغف — رحلة مستمرة." data-en="Made with curiosity — an ongoing journey.">صُنع بشغف — رحلة مستمرة.</p><span>© <span id="year"></span> TATA</span></footer>
+<script src="script.js"></script>
+</body></html>
